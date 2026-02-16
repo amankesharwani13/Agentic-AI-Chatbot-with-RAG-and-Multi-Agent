@@ -1,0 +1,37 @@
+# -------------------------------
+# LangChain + LangGraph (Full)
+# -------------------------------
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+langgraph[all]
+langgraph[sqlite]
+langgraph-checkpoint-sqlite
+
+# -------------------------------
+# Required for DuckDuckGo Search
+# -------------------------------
+ddgs
+
+# -------------------------------
+# Vector DB / PDF / Embeddings
+# -------------------------------
+faiss-cpu
+pypdf
+python-dotenv
+typing-extensions
+
+# -------------------------------
+# Streamlit UI
+# -------------------------------
+streamlit
+
+# -------------------------------
+# Utilities
+# -------------------------------
+requests
+flask
+mcp
+openai
